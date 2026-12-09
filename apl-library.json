@@ -1,20 +1,20 @@
 {
-  "name": "http_sfv",
-  "package": "http_sfv",
-  "version": "1.0.0",
-  "title": "مكتبة http_sfv — مكتبة http_sfv للغة APL للغة APL",
-  "description": "مكتبة http_sfv للغة APL. كلمات عربية للغة APL تلف حزمة http_sfv.",
-  "entry": "http_sfv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "http_sfv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "http_sfv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-http_sfv"
+ "name": "http_sfv",
+ "package": "http_sfv",
+ "version": "1.0.0",
+ "title": "مكتبة http_sfv للغة APL",
+ "description": "مكتبة http_sfv للغة APL. كلمات عربية للغة APL تلف حزمة http_sfv.",
+ "entry": "http_sfv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "http_sfv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "http_sfv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-http_sfv"
 }
