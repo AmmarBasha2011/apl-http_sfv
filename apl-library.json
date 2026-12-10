@@ -3,7 +3,7 @@
  "package": "http_sfv",
  "version": "1.0.0",
  "title": "مكتبة http_sfv للغة APL",
- "description": "مكتبة http_sfv للغة APL. كلمات عربية للغة APL تلف حزمة http_sfv.",
+ "description": "تحليل قيم حقول HTTP المهيكلة وبناؤها بأسماء عربية: الرموز والقيم المنطقية.",
  "entry": "http_sfv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
